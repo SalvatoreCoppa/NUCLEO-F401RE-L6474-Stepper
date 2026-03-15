@@ -1,0 +1,14 @@
+# Cartelle di build
+Debug/
+Release/
+
+# File compilati e binari
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+
+# File di configurazione dell'IDE
+.metadata/
